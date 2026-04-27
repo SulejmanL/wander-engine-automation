@@ -1,0 +1,14 @@
+# WanderCheap — Starter Article Topics
+# Run: python main.py --batch topics.txt --category "Destinations"
+# Lines starting with # are ignored
+
+10 Cheapest Countries to Travel in 2026
+Budget Travel Guide: Southeast Asia on $30 a Day
+How to Find Cheap Flights: The Ultimate 2026 Guide
+Best Hostels in Europe for Under $20 a Night
+Digital Nomad on a Budget: Top 10 Cities in 2026
+Bangkok on a Budget: Street Food, Temples & Hidden Gems
+Backpacking South America: Complete Budget Guide 2026
+Cheap Eats in Lisbon: A Foodie's Budget Guide
+Bali on $25 a Day: The Ultimate Money-Saving Guide
+Hidden Gem Destinations in Eastern Europe for 2026
